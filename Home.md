@@ -1,7 +1,7 @@
 Welcome to the Overleaf-Workshop wiki!
 
 The wiki is currently provided in the project [doc](https://github.com/iamhyc/Overleaf-Workshop/tree/master/docs) folder.
-We only maintain and update the index of the documentation here.
+We only maintain the index of the documentation here.
 
 ## For Users
 
