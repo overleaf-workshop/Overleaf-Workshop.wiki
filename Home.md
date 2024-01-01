@@ -24,4 +24,4 @@ We only maintain the index of the documentation here.
 - [Overleaf Server Public API](https://github.com/iamhyc/Overleaf-Workshop/tree/master/docs/webapi.md)
 - [Overleaf Workshop Extension Anatomy](https://github.com/iamhyc/Overleaf-Workshop/tree/master/docs/anatomy.md)
 - [How to Contribute](https://github.com/iamhyc/Overleaf-Workshop/tree/master/CONTRIBUTING.md#contribution-guidance)
-- [How to Build](https://github.com/iamhyc/Overleaf-Workshop/tree/master/docs/CONTRIBUTING.md#development-guidance)
+- [How to Build](https://github.com/iamhyc/Overleaf-Workshop/tree/master/CONTRIBUTING.md#development-guidance)
