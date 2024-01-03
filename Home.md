@@ -14,6 +14,7 @@ We only maintain the index of the documentation here.
   - [Intellisense](https://github.com/iamhyc/Overleaf-Workshop/tree/master/docs/wiki.md#intellisense)
   - [Collaboration](https://github.com/iamhyc/Overleaf-Workshop/tree/master/docs/wiki.md#collaboration)
 - [Advanced Usage](https://github.com/iamhyc/Overleaf-Workshop/tree/master/docs/wiki.md#advanced-usage)
+  - [Advance Chat Messsage](https://github.com/iamhyc/Overleaf-Workshop/tree/master/docs/wiki.md#advance-chat-message)
   - [Local Replica](https://github.com/iamhyc/Overleaf-Workshop/tree/master/docs/wiki.md#local-replica-source-control)
   - [Invisible Mode (Source Control)](https://github.com/iamhyc/Overleaf-Workshop/tree/master/docs/wiki.md#invisible-mode)
   - [Commands and Shortcuts](https://github.com/iamhyc/Overleaf-Workshop/tree/master/docs/wiki.md#commands-and-shortcuts)
